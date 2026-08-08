@@ -1,2 +1,2 @@
 # -OIBSIP
-Web Development Internship — building responsive web applications using HTML, CSS, JavaScript, and modern web development tools.
+A collection of Web Development projects completed during my Oasis Infobyte internship, showcasing practical skills in frontend development and responsive web design.
